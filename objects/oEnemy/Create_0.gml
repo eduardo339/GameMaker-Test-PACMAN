@@ -1,5 +1,5 @@
 /// @description Iniciar el Sprite del enemigo
-
+randomise();
 sprite_index = sGhost;
 image_index = 0;
 

@@ -1,4 +1,5 @@
 /// @description Movimientos de sprites
+if(global.damage) or audio_is_playing(sndIntro) exit;
 
 if keyboard_check(vk_right) && place_free(x+1,y) && place_snapped(20, 20){ 
 	direction = 0;

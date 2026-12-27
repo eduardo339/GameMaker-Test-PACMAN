@@ -13,8 +13,8 @@
   ],
   "name":"rTitleScreen",
   "parent":{
-    "name":"Roms",
-    "path":"folders/Roms.yy",
+    "name":"MenuScreens",
+    "path":"folders/Roms/MenuScreens.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

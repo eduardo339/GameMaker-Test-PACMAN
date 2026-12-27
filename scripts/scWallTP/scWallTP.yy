@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scWallTP",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scWallTP",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
