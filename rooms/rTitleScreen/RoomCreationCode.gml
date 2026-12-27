@@ -1,0 +1,1 @@
+room_goto(rGame); // Envia de la pantalla principal a la primera pantalla del juego
