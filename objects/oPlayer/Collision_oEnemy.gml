@@ -13,14 +13,22 @@ if (other.sprite_index == sScaredGhost){
 		image_index = col;
 	}
 }else {
-	if(global.damage == false){
+	if(global.damage == false && x = other.x || y = other.y){
 		audio_stop_all();
 		audio_play_sound(sndDeath,10, false);
+		
+		// reiniciar velocidad del nivel
+		game_set_speed(55, gamespeed_fps);
+		oControl.alarm[1] = game_get_speed(gamespeed_fps) * 15;
 		
 		speed = 0;
 		global.lifes -=1;
 		sprite_index = sPlayerDead;
 		image_speed = 1;
 		global.damage = true;
+		
+		with(oBonus){
+			instance_destroy();
+		};
 	}
 }
